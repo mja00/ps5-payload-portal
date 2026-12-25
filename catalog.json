@@ -200,12 +200,12 @@
     "notes": "Set the console's DNS server to 127.0.0.1 to use it. By default it blocks PlayStation servers, which you can change in /data/nanodns/nanodns.ini.",
     "firmware": [],
     "release": {
-      "version": "0.4",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-      "size": 132352,
-      "sha256": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1"
+      "version": "0.4a",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "size": 132360,
+      "sha256": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
     },
-    "file": "nanodns-fea649cea7546eab.elf"
+    "file": "nanodns-9accb9763d126fd0.elf"
   },
   {
     "id": "nexhen",
