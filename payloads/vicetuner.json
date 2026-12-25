@@ -14,5 +14,9 @@
     "size": 526096,
     "sha256": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7"
   },
+  "updateBlocked": {
+    "version": "v2.4.3b",
+    "reason": "0 files match the asset pattern, expected 1"
+  },
   "firmware": []
 }

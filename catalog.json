@@ -309,6 +309,10 @@
     "license": "GPL-3.0",
     "webPort": 6160,
     "notes": "Only for Grand Theft Auto VI. Run it before you start the game.",
+    "updateBlocked": {
+      "version": "v2.4.3b",
+      "reason": "0 files match the asset pattern, expected 1"
+    },
     "firmware": [],
     "release": {
       "version": "v2.4.2",
