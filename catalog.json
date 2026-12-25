@@ -309,18 +309,14 @@
     "license": "GPL-3.0",
     "webPort": 6160,
     "notes": "Only for Grand Theft Auto VI. Run it before you start the game.",
-    "updateBlocked": {
-      "version": "v2.4.3b",
-      "reason": "0 files match the asset pattern, expected 1"
-    },
     "firmware": [],
     "release": {
-      "version": "v2.4.2",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
-      "size": 526096,
-      "sha256": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7"
+      "version": "v2.4.3b",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "size": 560936,
+      "sha256": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8"
     },
-    "file": "vicetuner-c5eec71d9b933a2b.elf"
+    "file": "vicetuner-43dc89cad9bed2ff.elf"
   },
   {
     "id": "web-file-manager",
