@@ -183,12 +183,12 @@
       }
     ],
     "release": {
-      "version": "evergreen-e004383",
+      "version": "evergreen-0a48673",
       "url": "https://github.com/mja00/kstuff-ng/releases/download/evergreen/kstuff.elf",
-      "size": 2155656,
-      "sha256": "7a45ef09a0b04f9fc8f65c353d0f8d116466df8216e747678509c0175c327d20"
+      "size": 2172040,
+      "sha256": "65bfd5554bbe4240145105533a29aa56199ff95270368032467a8d2491626186"
     },
-    "file": "kstuff-ng-7a45ef09a0b04f9f.elf"
+    "file": "kstuff-ng-65bfd5554bbe4240.elf"
   },
   {
     "id": "nanodns",
