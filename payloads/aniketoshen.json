@@ -8,10 +8,17 @@
   "asset": "AniketosHEN\\.elf",
   "notes": "Includes its own kstuff and services. Its README lists 14.00 to 14.23 with kstuff disabled.",
   "release": {
+    "version": "v2.1.3",
+    "url": "https://github.com/Andrew-dll/AniketosHEN_2.0/releases/download/v2.1.3/AniketosHEN.elf",
+    "size": 8215520,
+    "sha256": "109dcf096d64789ba963259ffae987e2fe6ff29e661e8889f86aac35f821c9a1"
+  },
+  "fallback": {
     "version": "v2.1.2",
     "url": "https://github.com/Andrew-dll/AniketosHEN_2.0/releases/download/v2.1.2/AniketosHEN.elf",
     "size": 8216584,
-    "sha256": "03e708977473f1577309f2b1cdb701deda36816498a73c4414a37ee61c701ea1"
+    "sha256": "03e708977473f1577309f2b1cdb701deda36816498a73c4414a37ee61c701ea1",
+    "file": "aniketoshen-03e708977473f157.elf"
   },
   "firmware": [
     {
