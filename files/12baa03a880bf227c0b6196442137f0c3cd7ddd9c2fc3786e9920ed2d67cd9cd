@@ -1,0 +1,380 @@
+[
+  {
+    "id": "aniketoshen",
+    "name": "AniketosHEN",
+    "description": "Homebrew enabler and system toolbox, forked from OnionHEN.",
+    "category": "system",
+    "source": "https://github.com/Andrew-dll/AniketosHEN_2.0",
+    "license": "GPL-3.0",
+    "notes": "Includes its own kstuff and services. Its README lists 14.00 to 14.23 with kstuff disabled.",
+    "fallback": {
+      "version": "v2.1.2",
+      "url": "https://github.com/Andrew-dll/AniketosHEN_2.0/releases/download/v2.1.2/AniketosHEN.elf",
+      "size": 8216584,
+      "sha256": "03e708977473f1577309f2b1cdb701deda36816498a73c4414a37ee61c701ea1",
+      "file": "aniketoshen-03e708977473f157.elf"
+    },
+    "firmware": [
+      {
+        "version": "14.23",
+        "status": "works",
+        "payload": "v2.1.2",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#aniketoshen"
+      },
+      {
+        "version": "14.22",
+        "status": "works",
+        "payload": "v2.1.2",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#aniketoshen"
+      },
+      {
+        "version": "14.20",
+        "status": "works",
+        "payload": "v2.1.2",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#aniketoshen"
+      },
+      {
+        "version": "14.10",
+        "status": "works",
+        "payload": "v2.1.2",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#aniketoshen"
+      },
+      {
+        "version": "14.00",
+        "status": "works",
+        "payload": "v2.1.2",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#aniketoshen"
+      },
+      {
+        "version": "13.60",
+        "status": "works",
+        "payload": "v2.1.2",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#aniketoshen"
+      }
+    ],
+    "release": {
+      "version": "v2.1.3",
+      "url": "https://github.com/Andrew-dll/AniketosHEN_2.0/releases/download/v2.1.3/AniketosHEN.elf",
+      "size": 8215520,
+      "sha256": "109dcf096d64789ba963259ffae987e2fe6ff29e661e8889f86aac35f821c9a1"
+    },
+    "file": "aniketoshen-109dcf096d64789b.elf"
+  },
+  {
+    "id": "ftpsrv",
+    "name": "FTP Server",
+    "description": "FTP access to the console on port 2121.",
+    "category": "networking",
+    "source": "https://github.com/ps5-payload-dev/ftpsrv",
+    "license": "GPL-3.0",
+    "firmware": [
+      {
+        "version": "14.00",
+        "status": "works",
+        "payload": "v0.23",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#ftp-server"
+      }
+    ],
+    "release": {
+      "version": "v0.23",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+      "size": 192728,
+      "sha256": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
+    },
+    "file": "ftpsrv-93a20d6279e41af4.elf"
+  },
+  {
+    "id": "garlic-savemgr",
+    "name": "Garlic Save Manager",
+    "description": "Decrypt, encrypt and browse game saves from a web page.",
+    "category": "files",
+    "source": "https://github.com/earthonion/garlic-savemgr",
+    "license": "GPL-3.0",
+    "webPort": 8082,
+    "notes": "Back up your saves before changing them.",
+    "firmware": [],
+    "release": {
+      "version": "v2.0.8-sdk-src",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
+      "size": 1885080,
+      "sha256": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2"
+    },
+    "file": "garlic-savemgr-40fc6f798d6d0bd4.elf"
+  },
+  {
+    "id": "haul",
+    "name": "Haul",
+    "description": "Shows the games on every drive and moves them between drives.",
+    "category": "files",
+    "source": "https://github.com/Dang3rZone/Haul",
+    "license": "GPL-3.0",
+    "webPort": 8910,
+    "firmware": [],
+    "release": {
+      "version": "v2.4.2",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
+      "size": 1427040,
+      "sha256": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61"
+    },
+    "file": "haul-8967258fd0b5dcce.elf"
+  },
+  {
+    "id": "kraken-mount",
+    "name": "Kraken Mount",
+    "description": "Mounts games from any drive and manages your library.",
+    "category": "games",
+    "source": "https://github.com/quer3q/kraken-mount",
+    "license": "GPL-3.0",
+    "webPort": 8097,
+    "notes": "Don't run it together with ShadowMountPlus: Kraken Mount waits until that stops. Fake-signed games also need kstuff.",
+    "firmware": [],
+    "release": {
+      "version": "v0.6.3",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+      "size": 7947888,
+      "sha256": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778"
+    },
+    "file": "kraken-mount-8c2eb7eeb850a289.elf"
+  },
+  {
+    "id": "kstuff-ng",
+    "name": "kstuff-ng (mja00)",
+    "description": "Kernel support for running homebrew and fake packages, with 14.xx support in progress.",
+    "category": "system",
+    "source": "https://github.com/mja00/kstuff-ng",
+    "license": "GPL-3.0",
+    "notes": "Work in progress. Run it once per restart, and not together with another kstuff.",
+    "fallback": {
+      "version": "evergreen-e78e777",
+      "url": "https://github.com/mja00/kstuff-ng/releases/download/evergreen/kstuff.elf",
+      "size": 2062856,
+      "sha256": "261ca3e4a24a667ac570a742d530d39dc9400d498e10cec25cfbfc881e7fa842",
+      "file": "kstuff-ng-261ca3e4a24a667a.elf"
+    },
+    "firmware": [
+      {
+        "version": "14.23",
+        "status": "works",
+        "payload": "evergreen-e78e777",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#kstuff-ng"
+      },
+      {
+        "version": "14.20",
+        "status": "works",
+        "payload": "evergreen-e78e777",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#kstuff-ng"
+      },
+      {
+        "version": "14.10",
+        "status": "works",
+        "payload": "evergreen-e78e777",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#kstuff-ng"
+      },
+      {
+        "version": "14.00",
+        "status": "works",
+        "payload": "evergreen-e78e777",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#kstuff-ng"
+      },
+      {
+        "version": "14.10",
+        "status": "partial",
+        "payload": "evergreen-c640353",
+        "evidence": "https://github.com/mja00/kstuff-ng/releases/tag/evergreen"
+      },
+      {
+        "version": "14.00",
+        "status": "partial",
+        "payload": "evergreen-c640353",
+        "evidence": "https://github.com/mja00/kstuff-ng/releases/tag/evergreen"
+      }
+    ],
+    "release": {
+      "version": "evergreen-36fadb8",
+      "url": "https://github.com/mja00/kstuff-ng/releases/download/evergreen/kstuff.elf",
+      "size": 2172040,
+      "sha256": "0b3163086c6144efbbfbd83e10bb732e3c68b8ad45071c0f1e974c97040dd1ca"
+    },
+    "file": "kstuff-ng-0b3163086c6144ef.elf"
+  },
+  {
+    "id": "nanodns",
+    "name": "nanoDNS",
+    "description": "DNS proxy on the console, with its own answers for domains you choose.",
+    "category": "networking",
+    "source": "https://github.com/drakmor/nanoDNS",
+    "license": "GPL-3.0",
+    "notes": "Set the console's DNS server to 127.0.0.1 to use it. By default it blocks PlayStation servers, which you can change in /data/nanodns/nanodns.ini.",
+    "firmware": [],
+    "release": {
+      "version": "0.4a",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "size": 132360,
+      "sha256": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464"
+    },
+    "file": "nanodns-9accb9763d126fd0.elf"
+  },
+  {
+    "id": "nexhen",
+    "name": "nexHEN",
+    "description": "Homebrew enabler with a toolbox for payloads, plugins, packages, cheats and game patches.",
+    "category": "system",
+    "source": "https://github.com/ItsJokerZz/nexHEN",
+    "license": "GPL-3.0",
+    "notes": "Core HEN features such as fake package support need kstuff.",
+    "firmware": [],
+    "release": {
+      "version": "v1.50",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "size": 2338304,
+      "sha256": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
+    },
+    "file": "nexhen-90696a2dbda2ba57.elf"
+  },
+  {
+    "id": "patchdl",
+    "name": "PatchDL",
+    "description": "Finds and installs official updates for your PS5 and PS4 games.",
+    "category": "games",
+    "source": "https://github.com/knutwurst/ps5-patchdl",
+    "license": "GPL-3.0",
+    "webPort": 12880,
+    "notes": "Only updates games installed from disc or the PlayStation Store.",
+    "firmware": [],
+    "release": {
+      "version": "v0.3.18",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "size": 10483128,
+      "sha256": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560"
+    },
+    "file": "patchdl-e991d715f24ea239.elf"
+  },
+  {
+    "id": "payload-manager",
+    "name": "Payload Manager",
+    "description": "Dashboard for managing and autoloading payloads.",
+    "category": "utilities",
+    "source": "https://github.com/itsPLK/ps5-payload-manager",
+    "license": "GPL-3.0",
+    "webPort": 8084,
+    "firmware": [],
+    "release": {
+      "version": "v0.6.6",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+      "size": 2845144,
+      "sha256": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+    },
+    "file": "payload-manager-43817f3d8bc7ab7f.elf"
+  },
+  {
+    "id": "ps5-dump-forge",
+    "name": "Dump Forge",
+    "description": "Converts and edits game folders, disk images and packages.",
+    "category": "games",
+    "source": "https://github.com/quer3q/ps5-dump-forge",
+    "license": "GPL-3.0",
+    "webPort": 8095,
+    "firmware": [],
+    "release": {
+      "version": "v0.7.2",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
+      "size": 21647144,
+      "sha256": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14"
+    },
+    "file": "ps5-dump-forge-43a309b0bd4494b3.elf"
+  },
+  {
+    "id": "shadowmountplus",
+    "name": "ShadowMountPlus",
+    "description": "Mounts game folders and disk images and adds them to the home screen.",
+    "category": "games",
+    "source": "https://github.com/drakmor/ShadowMountPlus",
+    "license": "GPL-3.0",
+    "webPort": 10101,
+    "notes": "Needs kstuff. Don't run it together with Kraken Mount. Mounting disk images can corrupt data, so back up your saves first.",
+    "firmware": [],
+    "release": {
+      "version": "1.17beta13b",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "size": 3643120,
+      "sha256": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e"
+    },
+    "file": "shadowmountplus-ae28a25402ffa3d1.elf"
+  },
+  {
+    "id": "shsrv",
+    "name": "Shell Server",
+    "description": "Telnet-style shell on port 2323.",
+    "category": "networking",
+    "source": "https://github.com/ps5-payload-dev/shsrv",
+    "license": "GPL-3.0",
+    "firmware": [
+      {
+        "version": "14.00",
+        "status": "works",
+        "payload": "v0.20",
+        "evidence": "https://github.com/mja00/ps5-payload-portal/blob/main/docs/firmware-tests.md#shell-server"
+      }
+    ],
+    "release": {
+      "version": "v0.20",
+      "url": "https://github.com/ps5-payload-dev/shsrv/releases/download/v0.20/shsrv-ps5.elf",
+      "size": 986184,
+      "sha256": "fa4ccb2587bb61be317df0d001f668b17ebf9b4aafad87acf691b1fb8da0bd2d"
+    },
+    "file": "shsrv-fa4ccb2587bb61be.elf"
+  },
+  {
+    "id": "vicetuner",
+    "name": "ViceTuner",
+    "description": "Frame rate unlock, frame generation and visual settings for GTA VI.",
+    "category": "games",
+    "source": "https://github.com/HSgod/ViceTuner",
+    "license": "GPL-3.0",
+    "webPort": 6160,
+    "notes": "Only for Grand Theft Auto VI. Run it before you start the game.",
+    "firmware": [],
+    "release": {
+      "version": "v2.4.3b",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "size": 560936,
+      "sha256": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8"
+    },
+    "file": "vicetuner-43dc89cad9bed2ff.elf"
+  },
+  {
+    "id": "web-file-manager",
+    "name": "Web File Manager",
+    "description": "Browse, copy and edit files on the console from a web page.",
+    "category": "files",
+    "source": "https://github.com/owendswang/ps5-web-file-manager",
+    "license": "GPL-3.0",
+    "webPort": 8888,
+    "firmware": [],
+    "release": {
+      "version": "v1.18",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
+      "size": 1084968,
+      "sha256": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8"
+    },
+    "file": "web-file-manager-256cea35bffa7e31.elf"
+  },
+  {
+    "id": "zftpd",
+    "name": "zftpd",
+    "description": "FTP server on port 2120, with a web file manager that can also install packages.",
+    "category": "networking",
+    "source": "https://github.com/seregonwar/zftpd",
+    "license": "MIT",
+    "webPort": 8888,
+    "notes": "Has no password, so use it only on a network you trust. Don't run it together with Web File Manager, which uses the same port.",
+    "firmware": [],
+    "release": {
+      "version": "1.7.2",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "size": 19293544,
+      "sha256": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb"
+    },
+    "file": "zftpd-caf533bcb114d9ac.elf"
+  }
+]
