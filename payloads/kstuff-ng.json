@@ -9,10 +9,10 @@
   "rolling": true,
   "notes": "Work in progress. Run it once per restart, and not together with another kstuff.",
   "release": {
-    "version": "evergreen-0a48673",
+    "version": "evergreen-36fadb8",
     "url": "https://github.com/mja00/kstuff-ng/releases/download/evergreen/kstuff.elf",
     "size": 2172040,
-    "sha256": "65bfd5554bbe4240145105533a29aa56199ff95270368032467a8d2491626186"
+    "sha256": "0b3163086c6144efbbfbd83e10bb732e3c68b8ad45071c0f1e974c97040dd1ca"
   },
   "fallback": {
     "version": "evergreen-e78e777",
