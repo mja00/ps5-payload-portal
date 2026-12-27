@@ -138,19 +138,12 @@
   },
   {
     "id": "kstuff-ng",
-    "name": "kstuff-ng (mja00)",
-    "description": "Kernel support for running homebrew and fake packages, with 14.xx support in progress.",
+    "name": "kstuff-ng",
+    "description": "Kernel support for running homebrew and fake packages on 14.xx.",
     "category": "system",
-    "source": "https://github.com/mja00/kstuff-ng",
+    "source": "https://github.com/EchoStretch/kstuff-ng",
     "license": "GPL-3.0",
-    "notes": "Work in progress. Run it once per restart, and not together with another kstuff.",
-    "fallback": {
-      "version": "evergreen-e78e777",
-      "url": "https://github.com/mja00/kstuff-ng/releases/download/evergreen/kstuff.elf",
-      "size": 2062856,
-      "sha256": "261ca3e4a24a667ac570a742d530d39dc9400d498e10cec25cfbfc881e7fa842",
-      "file": "kstuff-ng-261ca3e4a24a667a.elf"
-    },
+    "notes": "Only for 14.00 and later. Don't run it on 13.60 or below. Run it once per restart, and not together with another kstuff.",
     "firmware": [
       {
         "version": "14.23",
@@ -190,12 +183,12 @@
       }
     ],
     "release": {
-      "version": "evergreen-67def1e",
-      "url": "https://github.com/mja00/kstuff-ng/releases/download/evergreen/kstuff.elf",
-      "size": 2172040,
-      "sha256": "72508441e57268c05f00385dcf838ac8e0224f2938e0a2dcccd8e92d35842b8c"
+      "version": "v1.06",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "size": 2173752,
+      "sha256": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
     },
-    "file": "kstuff-ng-72508441e57268c0.elf"
+    "file": "kstuff-ng-4774ca67f714d2ea.elf"
   },
   {
     "id": "nanodns",
