@@ -111,12 +111,12 @@
     "webPort": 8910,
     "firmware": [],
     "release": {
-      "version": "v2.4.2",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
+      "version": "v2.4.3",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.3/haul.elf",
       "size": 1427040,
-      "sha256": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61"
+      "sha256": "d3664dd79c0c3e074773dc01134643a77c9242068b7a01e8d1cd4b0813125bea"
     },
-    "file": "haul-8967258fd0b5dcce.elf"
+    "file": "haul-d3664dd79c0c3e07.elf"
   },
   {
     "id": "kraken-mount",
