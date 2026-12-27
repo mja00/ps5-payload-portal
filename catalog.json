@@ -368,17 +368,13 @@
     "license": "MIT",
     "webPort": 8888,
     "notes": "Has no password, so use it only on a network you trust. Don't run it together with Web File Manager, which uses the same port.",
-    "updateBlocked": {
-      "version": "v1.9.0-beta",
-      "reason": "0 files match the asset pattern, expected 1"
-    },
     "firmware": [],
     "release": {
-      "version": "1.7.2",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
-      "size": 19293544,
-      "sha256": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb"
+      "version": "v1.8.0",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+      "size": 19295856,
+      "sha256": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3"
     },
-    "file": "zftpd-caf533bcb114d9ac.elf"
+    "file": "zftpd-591838df244f3797.elf"
   }
 ]
