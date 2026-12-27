@@ -9,10 +9,10 @@
   "webPort": 8888,
   "notes": "Has no password, so use it only on a network you trust. Don't run it together with Web File Manager, which uses the same port.",
   "release": {
-    "version": "v1.8.0",
-    "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+    "version": "v1.8.1",
+    "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
     "size": 19295856,
-    "sha256": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3"
+    "sha256": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
   },
   "firmware": []
 }
