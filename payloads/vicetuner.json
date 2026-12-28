@@ -9,10 +9,10 @@
   "webPort": 6160,
   "notes": "Only for Grand Theft Auto VI. Run it before you start the game.",
   "release": {
-    "version": "v2.4.3b",
-    "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
-    "size": 560936,
-    "sha256": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8"
+    "version": "v2.4.4",
+    "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+    "size": 579032,
+    "sha256": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c"
   },
   "firmware": []
 }
