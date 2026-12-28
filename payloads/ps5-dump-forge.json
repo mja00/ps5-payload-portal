@@ -8,10 +8,10 @@
   "asset": "ps5-dump-forge-[\\d.]+-ps5\\.elf",
   "webPort": 8095,
   "release": {
-    "version": "v0.7.2",
-    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
-    "size": 21647144,
-    "sha256": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14"
+    "version": "v0.7.3",
+    "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+    "size": 21925672,
+    "sha256": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8"
   },
   "firmware": []
 }
