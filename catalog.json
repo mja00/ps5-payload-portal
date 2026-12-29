@@ -94,12 +94,12 @@
     "notes": "Back up your saves before changing them.",
     "firmware": [],
     "release": {
-      "version": "v2.0.8-sdk-src",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
-      "size": 1885080,
-      "sha256": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2"
+      "version": "v2.0.11",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.11/garlic-savemgr.elf",
+      "size": 2413192,
+      "sha256": "5501dd888bb2d8ee2041b63f45f9bda1f1352d4d621102387caf4506f04f0aed"
     },
-    "file": "garlic-savemgr-40fc6f798d6d0bd4.elf"
+    "file": "garlic-savemgr-5501dd888bb2d8ee.elf"
   },
   {
     "id": "haul",
