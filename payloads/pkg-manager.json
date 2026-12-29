@@ -9,10 +9,10 @@
   "webPort": 8844,
   "hidden": "v1.5.1 never starts on 14.00, and one report says it doesn't work on 14.10.",
   "release": {
-    "version": "v1.5.1",
-    "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
+    "version": "v1.5.2",
+    "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
     "size": 1988168,
-    "sha256": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca"
+    "sha256": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4"
   },
   "firmware": []
 }

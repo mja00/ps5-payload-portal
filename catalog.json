@@ -252,12 +252,12 @@
     "webPort": 8084,
     "firmware": [],
     "release": {
-      "version": "v0.6.6",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+      "version": "v0.6.7",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
       "size": 2845144,
-      "sha256": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+      "sha256": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb"
     },
-    "file": "payload-manager-43817f3d8bc7ab7f.elf"
+    "file": "payload-manager-08a7d721f2f266f2.elf"
   },
   {
     "id": "ps5-dump-forge",
