@@ -94,12 +94,12 @@
     "notes": "Back up your saves before changing them.",
     "firmware": [],
     "release": {
-      "version": "v2.0.12",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
-      "size": 2413192,
-      "sha256": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc"
+      "version": "v2.0.15",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
+      "size": 2565288,
+      "sha256": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01"
     },
-    "file": "garlic-savemgr-5a85e5a2fa78b0bc.elf"
+    "file": "garlic-savemgr-a08179a12313d8ef.elf"
   },
   {
     "id": "haul",
@@ -345,12 +345,12 @@
     "webPort": 8888,
     "firmware": [],
     "release": {
-      "version": "v1.18",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
-      "size": 1084968,
-      "sha256": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8"
+      "version": "v1.19",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+      "size": 1101384,
+      "sha256": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c"
     },
-    "file": "web-file-manager-256cea35bffa7e31.elf"
+    "file": "web-file-manager-c1f6cbbb0d38036c.elf"
   },
   {
     "id": "zftpd",

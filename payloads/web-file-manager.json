@@ -8,10 +8,10 @@
   "asset": "web-file-mgr-v[\\d.]+\\.elf",
   "webPort": 8888,
   "release": {
-    "version": "v1.18",
-    "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
-    "size": 1084968,
-    "sha256": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8"
+    "version": "v1.19",
+    "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+    "size": 1101384,
+    "sha256": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c"
   },
   "firmware": []
 }
