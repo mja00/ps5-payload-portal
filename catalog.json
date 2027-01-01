@@ -294,6 +294,23 @@
     "file": "ps5-dump-forge-a68ceb3d5f9774c9.elf"
   },
   {
+    "id": "psstats",
+    "name": "PSStats Connect",
+    "description": "Check time played and see which trophies are still locked on your phone.",
+    "category": "utilities",
+    "source": "https://github.com/chongchonghaoman/psstats",
+    "license": "MIT",
+    "notes": "Pair your phone using the code on the TV. Online sync needs internet access and a PSStats account. No PSN sign-in is required.",
+    "firmware": [],
+    "release": {
+      "version": "v0.3.4",
+      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.4/psstats-connect.elf",
+      "size": 2950360,
+      "sha256": "7cf59143a686e2ff1670615930d8c8b4463aafbdc931b60b25c3c7a4f71c1a55"
+    },
+    "file": "psstats-7cf59143a686e2ff.elf"
+  },
+  {
     "id": "shadowmountplus",
     "name": "ShadowMountPlus",
     "description": "Mounts game folders and disk images and adds them to the home screen.",
