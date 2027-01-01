@@ -9,10 +9,10 @@
   "webPort": 12880,
   "notes": "Only updates games installed from disc or the PlayStation Store.",
   "release": {
-    "version": "v0.3.20",
-    "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+    "version": "v0.3.21",
+    "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
     "size": 10501616,
-    "sha256": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae"
+    "sha256": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97"
   },
   "firmware": []
 }
