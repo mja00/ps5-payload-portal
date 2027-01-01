@@ -61,6 +61,23 @@
     "file": "aniketoshen-109dcf096d64789b.elf"
   },
   {
+    "id": "elnino-autoloader",
+    "name": "ElNino Autoloader",
+    "description": "Installs a home screen app that runs the ElNino jailbreak offline, then loads your payloads.",
+    "category": "system",
+    "source": "https://github.com/eymenhuda/elnino-autoloader",
+    "license": "GPL-3.0",
+    "notes": "Only for 14.00 to 14.42. Run it once to install, then restart the console and open the new app. Opens Payload Manager if you have no autoload.txt. If the jailbreak fails, turn the console fully off before trying again.",
+    "firmware": [],
+    "release": {
+      "version": "elnino-v1.0.8",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
+      "size": 2688256,
+      "sha256": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157"
+    },
+    "file": "elnino-autoloader-040af33f27016ddb.elf"
+  },
+  {
     "id": "ftpsrv",
     "name": "FTP Server",
     "description": "FTP access to the console on port 2121.",
