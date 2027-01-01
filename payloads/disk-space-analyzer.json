@@ -9,10 +9,10 @@
   "webPort": 8833,
   "hidden": "v1.6.2 never answers on 14.00.",
   "release": {
-    "version": "v1.6.2",
-    "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
-    "size": 11694896,
-    "sha256": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc"
+    "version": "v1.7.0",
+    "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf",
+    "size": 11890384,
+    "sha256": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e"
   },
   "firmware": []
 }

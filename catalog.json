@@ -94,12 +94,12 @@
     "notes": "Back up your saves before changing them.",
     "firmware": [],
     "release": {
-      "version": "v2.0.15",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
-      "size": 2565288,
-      "sha256": "a08179a12313d8ef41c4fe9473946f164128d8ffd6297dbcb071569e42a3af01"
+      "version": "v2.0.16",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
+      "size": 2570648,
+      "sha256": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24"
     },
-    "file": "garlic-savemgr-a08179a12313d8ef.elf"
+    "file": "garlic-savemgr-de64d5e7fca2d226.elf"
   },
   {
     "id": "haul",
@@ -129,12 +129,12 @@
     "notes": "Don't run it together with ShadowMountPlus: Kraken Mount waits until that stops. Fake-signed games also need kstuff.",
     "firmware": [],
     "release": {
-      "version": "v0.6.4",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
-      "size": 8242880,
-      "sha256": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc"
+      "version": "v0.6.5",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
+      "size": 8308576,
+      "sha256": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98"
     },
-    "file": "kraken-mount-8b9fa93dc980b2db.elf"
+    "file": "kraken-mount-5584b31e0768d5ce.elf"
   },
   {
     "id": "kstuff-ng",
