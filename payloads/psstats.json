@@ -8,10 +8,10 @@
   "asset": "psstats-connect\\.elf",
   "notes": "Pair your phone using the code on the TV. Online sync needs internet access and a PSStats account. No PSN sign-in is required.",
   "release": {
-    "version": "v0.3.4",
-    "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.4/psstats-connect.elf",
-    "size": 2950360,
-    "sha256": "7cf59143a686e2ff1670615930d8c8b4463aafbdc931b60b25c3c7a4f71c1a55"
+    "version": "v0.3.5",
+    "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.5/psstats-connect.elf",
+    "size": 3093875,
+    "sha256": "4437e587077a9cd6bd3b8332740004109a4388da3760bb03a4801d0aa088712d"
   },
   "firmware": []
 }
