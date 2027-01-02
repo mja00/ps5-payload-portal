@@ -9,10 +9,10 @@
   "webPort": 8082,
   "notes": "Back up your saves before changing them.",
   "release": {
-    "version": "v2.0.16",
-    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
-    "size": 2570648,
-    "sha256": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24"
+    "version": "v2.0.20",
+    "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.20/garlic-savemgr.elf",
+    "size": 2650632,
+    "sha256": "6d1679fd066813ef9d5defb1621b9fe57b311445efa66eafcd9fd8c695357a34"
   },
   "firmware": []
 }
